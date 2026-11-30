@@ -1,0 +1,42 @@
+[project]
+name = "assemblyai-nicegui"
+version = "0.1.0"
+description = "NiceGUI interface for the AssemblyAI transcriber"
+requires-python = ">=3.11"
+dependencies = [
+    "assemblyai==0.52.0",
+    "deepgram-sdk==7.2.0",
+    "markdown-it-py==4.0.0",
+    "nicegui==3.18.0",
+    "openai==2.20.0",
+    "pydantic-settings==2.12.0",
+    "python-dotenv==1.2.2",
+    "pyyaml==6.0.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-asyncio",
+    "pytest-playwright",
+    "ruff",
+]
+
+[tool.uv]
+link-mode = "copy"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+extend = "../pyproject.toml"
+
+[tool.ruff.lint]
+# Keep the folder name explicitly requested for the migration trial.
+extend-ignore = ["N999"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["NiceGUI", "src"]

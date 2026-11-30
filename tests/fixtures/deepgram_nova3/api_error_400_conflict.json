@@ -1,0 +1,10 @@
+{
+  "status_code": 400,
+  "error": "INVALID_QUERY_PARAMETER",
+  "message": "Cannot use both diarize and diarize_model parameters",
+  "request_id": "fixture-api-error-400-conflict",
+  "_fixture_meta": {
+    "trigger": "diarize=true together with diarize_model=v2",
+    "expected_mapping": "ASRInvalidRequest"
+  }
+}

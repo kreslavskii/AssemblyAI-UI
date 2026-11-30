@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "request_id": "fixture-empty-alternatives",
+    "duration": 1.0,
+    "channels": 1,
+    "models": ["general-nova-3"]
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": []
+      }
+    ]
+  }
+}

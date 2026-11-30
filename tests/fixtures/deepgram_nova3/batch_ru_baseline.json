@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "request_id": "fixture-batch-ru-baseline",
+    "sha256": "synthetic",
+    "created": "2026-08-12T00:00:00.000Z",
+    "duration": 25.234188,
+    "channels": 1,
+    "models": ["general-nova-3"],
+    "model_info": {
+      "00000000-0000-0000-0000-000000000001": {
+        "name": "general-nova-3",
+        "version": "2025-09-24.28817",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Сегодня две тысячи двадцать шестой год. Deepgram Nova-3 проверяет Альфа Бета.",
+            "confidence": 0.91,
+            "words": [
+              {
+                "word": "сегодня",
+                "punctuated_word": "Сегодня",
+                "start": 0.32,
+                "end": 0.76,
+                "confidence": 0.95
+              },
+              {
+                "word": "две",
+                "punctuated_word": "две",
+                "start": 0.8,
+                "end": 0.98,
+                "confidence": 0.9
+              },
+              {
+                "word": "тысячи",
+                "punctuated_word": "тысячи",
+                "start": 1.0,
+                "end": 1.4,
+                "confidence": 0.88
+              },
+              {
+                "word": "двадцать",
+                "punctuated_word": "двадцать",
+                "start": 1.42,
+                "end": 1.8,
+                "confidence": 0.87
+              },
+              {
+                "word": "шестой",
+                "punctuated_word": "шестой",
+                "start": 1.82,
+                "end": 2.2,
+                "confidence": 0.86
+              },
+              {
+                "word": "год",
+                "punctuated_word": "год.",
+                "start": 2.22,
+                "end": 2.5,
+                "confidence": 0.93
+              },
+              {
+                "word": "deepgram",
+                "punctuated_word": "Deepgram",
+                "start": 3.0,
+                "end": 3.5,
+                "confidence": 0.7
+              },
+              {
+                "word": "nova",
+                "punctuated_word": "Nova-3",
+                "start": 3.55,
+                "end": 4.0,
+                "confidence": 0.72
+              },
+              {
+                "word": "проверяет",
+                "punctuated_word": "проверяет",
+                "start": 4.1,
+                "end": 4.6,
+                "confidence": 0.94
+              },
+              {
+                "word": "альфа",
+                "punctuated_word": "Альфа",
+                "start": 4.7,
+                "end": 5.1,
+                "confidence": 0.8
+              },
+              {
+                "word": "бета",
+                "punctuated_word": "Бета.",
+                "start": 5.15,
+                "end": 5.5,
+                "confidence": 0.81
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "utterances": [
+      {
+        "id": "utt-1",
+        "start": 0.32,
+        "end": 2.5,
+        "confidence": 0.9,
+        "channel": 0,
+        "transcript": "Сегодня две тысячи двадцать шестой год.",
+        "speaker": 0,
+        "words": []
+      },
+      {
+        "id": "utt-2",
+        "start": 3.0,
+        "end": 5.5,
+        "confidence": 0.78,
+        "channel": 0,
+        "transcript": "Deepgram Nova-3 проверяет Альфа Бета.",
+        "speaker": 0,
+        "words": []
+      }
+    ]
+  }
+}

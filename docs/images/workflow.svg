@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">От записи к готовому тексту</title>
+  <desc id="desc">Добавьте аудио или видео, распознайте речь, проверьте реплики по записи. При необходимости обработайте текст, затем экспортируйте результат.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#60758a"/></marker>
+  </defs>
+  <rect width="1200" height="220" rx="16" fill="#f4f6f8"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#263445">
+    <text x="24" y="36" font-size="20" font-weight="600">От записи к готовому тексту</text>
+    <g fill="white" stroke="#d7e0e8">
+      <rect x="24" y="60" width="208" height="130" rx="12"/>
+      <rect x="260" y="60" width="208" height="130" rx="12"/>
+      <rect x="496" y="60" width="208" height="130" rx="12"/>
+      <rect x="732" y="60" width="208" height="130" rx="12" stroke-dasharray="5 4"/>
+      <rect x="968" y="60" width="208" height="130" rx="12"/>
+    </g>
+    <g stroke="#60758a" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M236 125 H254"/><path d="M472 125 H490"/><path d="M708 125 H726"/><path d="M944 125 H962"/>
+    </g>
+    <g font-size="13" fill="#2b5e88" font-weight="600">
+      <text x="42" y="85">01 · НА КОМПЬЮТЕРЕ</text>
+      <text x="278" y="85">02 · В ОБЛАКЕ</text>
+      <text x="514" y="85">03 · НА КОМПЬЮТЕРЕ</text>
+      <text x="750" y="85">04 · ПО ЖЕЛАНИЮ</text>
+      <text x="986" y="85">05 · НА КОМПЬЮТЕРЕ</text>
+    </g>
+    <g font-size="19" font-weight="600">
+      <text x="42" y="116">Добавить запись</text>
+      <text x="278" y="116">Распознать речь</text>
+      <text x="514" y="116">Проверить текст</text>
+      <text x="750" y="116">Обработать текст</text>
+      <text x="986" y="116">Экспортировать</text>
+    </g>
+    <g font-size="15" fill="#526477">
+      <text x="42" y="145">Аудио или видео</text><text x="42" y="168">с вашего компьютера</text>
+      <text x="278" y="145">AssemblyAI</text><text x="278" y="168">или Deepgram</text>
+      <text x="514" y="145">Прослушать реплики,</text><text x="514" y="168">исправить ошибки</text>
+      <text x="750" y="145">OpenAI в облаке;</text><text x="750" y="168">проверить изменения</text>
+      <text x="986" y="145">Документ, субтитры</text><text x="986" y="168">или данные JSON</text>
+    </g>
+  </g>
+</svg>

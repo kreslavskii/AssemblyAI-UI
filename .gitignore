@@ -1,28 +1,90 @@
-old/
-Rules/
-.*/
-.venv/  
-venv/
-__pycache__/
-# openai_smart_client/ — git submodule, не игнорируем
-*.bat
-*.wav
-*.txt
-*.pyc
-.git
-.pytest_cache
-*.*_
-.env
-# __init__.py
-CLAUDE.md 
-STATE.md 
-Summary_Session1_code.json 
-Summary_Session1.md 
-tmp.md 
-Knowledge.md 
-FLOW.md 
-Skills_Authoring_Guide.md 
-.cursorignore
-.cursorrules
-prompts/
-Current_plan.md
+# По умолчанию закрыто всё, кроме рабочего пакета ниже.
+*
+
+# Исследования и наборы данных: исключаются каталоги целиком.
+/experiments/
+/research/
+/Test_data/
+/prompt_experiments/
+/*_experiment_work/
+/formatting_control_work/
+/targeted_intervention_work/
+/assemblyai_u2_omission_research_dossier_2026-08-01/
+/Boundary_Safe_Chunking/
+/deepgram/
+/omission_guard/
+/Fundamentals_of_Russian_Communicative_Semantics/
+/правила гипотез/
+
+# Локальные записи, результаты, архивы и временные материалы.
+/in/
+/artifacts/
+/workspace/
+/old/
+/build/
+/tmp/
+/prompts/
+/Rules/
+/AssemblyAI_Portable/
+/AssemblyAI_Portable_new/
+
+# Общие файлы пакета. Рабочие .env и ключи остаются закрытыми.
+!/.gitignore
+!/.env.example
+!/README.md
+!/pyproject.toml
+!/uv.lock
+!/run.bat
+
+# Исходники приложения: только Python и штатная конфигурация.
+!/src/
+!/src/*.py
+!/src/prompts.yaml
+!/src/asr/
+!/src/asr/*.py
+
+# Интерфейс: рабочие модули, запуск и автономные тесты.
+# workspace, окружения и кэши внутри NiceGUI остаются закрытыми.
+!/NiceGUI/
+!/NiceGUI/*.py
+!/NiceGUI/pyproject.toml
+!/NiceGUI/uv.lock
+!/NiceGUI/run.bat
+!/NiceGUI/run.cmd
+!/NiceGUI/run.ps1
+!/NiceGUI/tests/
+!/NiceGUI/tests/*.py
+
+# Встроенный клиент: исходники, документация и настройки без ключей.
+!/openai_smart_client/
+!/openai_smart_client/*.py
+!/openai_smart_client/*.md
+!/openai_smart_client/openai_config.yaml
+
+# В tests смешаны рабочие и исследовательские проверки.
+# Разрешены только рабочие модули и искусственные примеры Deepgram.
+!/tests/
+!/tests/test_deepgram_provider.py
+!/tests/test_docx_markdown.py
+!/tests/test_postprocessor.py
+!/tests/test_provider_keys.py
+!/tests/test_transcriber_models.py
+!/tests/test_transcriber_omission_protection.py
+!/tests/test_transcriber_polling.py
+!/tests/fixtures/
+!/tests/fixtures/deepgram_nova3/
+!/tests/fixtures/deepgram_nova3/*.json
+
+# В tools публикуются только сборщик и файлы переносимого пакета.
+!/tools/
+!/tools/build_windows_portable.ps1
+!/tools/portable/
+!/tools/portable/README_PORTABLE.md
+!/tools/portable/Start-AssemblyAI.cmd
+
+# Документация исследований закрыта; разрешены три иллюстрации README.
+!/docs/
+!/docs/images/
+!/docs/images/interface-overview.png
+!/docs/images/interface-comparison.png
+!/docs/images/workflow.svg

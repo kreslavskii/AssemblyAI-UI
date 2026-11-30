@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "request_id": "fixture-timestamp-over-duration",
+    "duration": 25.234188,
+    "channels": 1,
+    "models": ["general-nova-3"]
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Таймстемп выходит за duration.",
+            "confidence": 0.8,
+            "words": [
+              {
+                "word": "таймстемп",
+                "punctuated_word": "Таймстемп",
+                "start": 24.0,
+                "end": 24.8,
+                "confidence": 0.8
+              },
+              {
+                "word": "выходит",
+                "punctuated_word": "выходит",
+                "start": 25.0,
+                "end": 25.6,
+                "confidence": 0.8
+              },
+              {
+                "word": "за",
+                "punctuated_word": "за",
+                "start": 25.7,
+                "end": 25.9,
+                "confidence": 0.8
+              },
+              {
+                "word": "duration",
+                "punctuated_word": "duration.",
+                "start": 26.0,
+                "end": 27.215,
+                "confidence": 0.7
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "utterances": [
+      {
+        "id": "over",
+        "start": 24.0,
+        "end": 27.215,
+        "transcript": "Таймстемп выходит за duration.",
+        "speaker": 0,
+        "channel": 0
+      }
+    ]
+  },
+  "_fixture_meta": {
+    "expected_warning": "utterance/word end exceeds metadata.duration; do not silently clamp"
+  }
+}

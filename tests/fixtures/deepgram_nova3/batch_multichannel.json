@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "request_id": "fixture-multichannel",
+    "duration": 10.0,
+    "channels": 2,
+    "models": ["general-nova-3"]
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Канал ноль говорит.",
+            "confidence": 0.9,
+            "words": [
+              {
+                "word": "канал",
+                "punctuated_word": "Канал",
+                "start": 0.2,
+                "end": 0.6,
+                "confidence": 0.9,
+                "speaker": 0,
+                "speaker_confidence": 0.8
+              },
+              {
+                "word": "ноль",
+                "punctuated_word": "ноль",
+                "start": 0.65,
+                "end": 0.95,
+                "confidence": 0.91,
+                "speaker": 0,
+                "speaker_confidence": 0.81
+              },
+              {
+                "word": "говорит",
+                "punctuated_word": "говорит.",
+                "start": 1.0,
+                "end": 1.4,
+                "confidence": 0.92,
+                "speaker": 0,
+                "speaker_confidence": 0.82
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "alternatives": [
+          {
+            "transcript": "Канал один отвечает.",
+            "confidence": 0.88,
+            "words": [
+              {
+                "word": "канал",
+                "punctuated_word": "Канал",
+                "start": 0.3,
+                "end": 0.7,
+                "confidence": 0.89,
+                "speaker": 0,
+                "speaker_confidence": 0.7
+              },
+              {
+                "word": "один",
+                "punctuated_word": "один",
+                "start": 0.75,
+                "end": 1.05,
+                "confidence": 0.9,
+                "speaker": 0,
+                "speaker_confidence": 0.72
+              },
+              {
+                "word": "отвечает",
+                "punctuated_word": "отвечает.",
+                "start": 1.1,
+                "end": 1.6,
+                "confidence": 0.88,
+                "speaker": 0,
+                "speaker_confidence": 0.71
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "utterances": [
+      {
+        "id": "c0u0",
+        "start": 0.2,
+        "end": 1.4,
+        "channel": 0,
+        "transcript": "Канал ноль говорит.",
+        "speaker": 0
+      },
+      {
+        "id": "c1u0",
+        "start": 0.3,
+        "end": 1.6,
+        "channel": 1,
+        "transcript": "Канал один отвечает.",
+        "speaker": 0
+      }
+    ]
+  },
+  "_fixture_meta": {
+    "speaker_identity_rule": "speaker_key must be channel-scoped: (channel, provider_speaker)"
+  }
+}
